@@ -1,0 +1,11 @@
+base: base.yaml
+exp_name: m1_irag_full
+method: irag
+description: "Proposed M1: Full Triplet iRAG with ICI loop, refined KG, aliases, inverse edges, and cross-tier chunk linking."
+max_hops: 2
+early_stop: true
+use_refiner: true
+use_aliases: true
+use_inverse: true
+use_bilingual: false
+search_mode: greedy

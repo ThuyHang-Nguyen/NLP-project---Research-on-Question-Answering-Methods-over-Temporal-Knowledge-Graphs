@@ -1,0 +1,33 @@
+# Shared defaults inherited by all experiment configs
+seed: 42
+hoi_start: 39
+hoi_end: 70
+
+# Paths (relative to thuyhu_irag/)
+chunks_vi_path: data/chunks/chunks_vi.jsonl
+chunks_bilingual_path: data/chunks/chunks_bilingual.jsonl
+triplets_raw_path: data/triplets/triplets_raw.jsonl
+triplets_refined_path: data/triplets/triplets_refined.jsonl
+aliases_path: data/aliases.json
+cache_dir: data/cache
+
+# LLM & retrieval defaults
+backend: hf_local
+model: Qwen/Qwen2.5-7B-Instruct
+temperature: 0.0
+max_new_tokens: 384
+max_context_tokens: 2400
+dense_model: BAAI/bge-m3
+use_bm25: true
+use_dense: true
+use_underthesea: false
+
+top_k_chunks: 6
+top_k_triplets: 15
+max_hops: 2
+early_stop: true
+use_refiner: true
+use_aliases: true
+use_inverse: true
+use_bilingual: false
+search_mode: greedy

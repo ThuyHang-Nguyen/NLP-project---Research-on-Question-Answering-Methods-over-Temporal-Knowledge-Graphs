@@ -1,0 +1,9 @@
+base: base.yaml
+exp_name: abl_no_inverse
+method: irag
+description: "Ablation: Disable inverse edges (r^-1) during KG neighbor expansion."
+max_hops: 2
+early_stop: true
+use_refiner: true
+use_aliases: true
+use_inverse: false

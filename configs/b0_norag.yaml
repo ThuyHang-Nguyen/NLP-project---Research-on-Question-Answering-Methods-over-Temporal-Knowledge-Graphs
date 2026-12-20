@@ -1,0 +1,5 @@
+base: base.yaml
+exp_name: b0_norag
+method: b0_norag
+description: "Baseline B0: Direct LLM without retrieval (measures parametric knowledge leakage)."
+max_hops: 0

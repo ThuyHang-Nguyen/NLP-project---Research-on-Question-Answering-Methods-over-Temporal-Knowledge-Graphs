@@ -1,0 +1,336 @@
+{
+  "edition": "Thủy Hử (70-chapter Jin Shengtan edition, CPR_06 v3)",
+  "hoi_start": 39,
+  "hoi_end": 70,
+  "num_chapters": 32,
+  "total_aligned_pairs": 4160,
+  "total_chunks": 455,
+  "total_words_vi": 186393,
+  "total_chars_src": 225792,
+  "avg_words_per_chunk": 460.9,
+  "min_words_per_chunk": 51,
+  "max_words_per_chunk": 921,
+  "target_words": 450,
+  "overlap_pairs": 1,
+  "qc_flagged_pairs_in_range": 3,
+  "member_shards": {
+    "TV1": {
+      "hoi_range": "39-46",
+      "num_chapters": 8,
+      "num_pairs": 1147,
+      "num_chunks": 128,
+      "word_count_vi": 52287
+    },
+    "TV2": {
+      "hoi_range": "47-54",
+      "num_chapters": 8,
+      "num_pairs": 1063,
+      "num_chunks": 109,
+      "word_count_vi": 45316
+    },
+    "TV3": {
+      "hoi_range": "55-62",
+      "num_chapters": 8,
+      "num_pairs": 1070,
+      "num_chunks": 120,
+      "word_count_vi": 49139
+    },
+    "TV4": {
+      "hoi_range": "63-70",
+      "num_chapters": 8,
+      "num_pairs": 880,
+      "num_chunks": 98,
+      "word_count_vi": 39651
+    }
+  },
+  "chapters": [
+    {
+      "hoi_num": 39,
+      "title_vi": "Hồi 39. | Cướp nghĩa đảng, | Anh hùng mến anh hùng",
+      "num_pairs": 110,
+      "num_chunks": 11,
+      "word_count_vi": 4569,
+      "char_count_src": 6049,
+      "qc_flagged_pairs": 0
+    },
+    {
+      "hoi_num": 40,
+      "title_vi": "Hồi 40. | Tống Giang mưu đánh Vô Vi Quán, | Trương Thuận bắt sống Hoàng Văn Bính",
+      "num_pairs": 137,
+      "num_chunks": 17,
+      "word_count_vi": 6731,
+      "char_count_src": 8152,
+      "qc_flagged_pairs": 0
+    },
+    {
+      "hoi_num": 41,
+      "title_vi": "Hồi 41. | Hoàn đạo đồng, nhận ba quyền thiên thư, | Tống Công Minh gặp Cửu Thiên Huyền Nữ",
+      "num_pairs": 139,
+      "num_chunks": 15,
+      "word_count_vi": 6177,
+      "char_count_src": 7394,
+      "qc_flagged_pairs": 0
+    },
+    {
+      "hoi_num": 42,
+      "title_vi": "Hồi 42. | Thương mẫu thân Lý Quỳ giết bốn hổ, | Cứu đồng đảng Chu Quý dốc một lòng",
+      "num_pairs": 168,
+      "num_chunks": 20,
+      "word_count_vi": 8067,
+      "char_count_src": 9810,
+      "qc_flagged_pairs": 0
+    },
+    {
+      "hoi_num": 43,
+      "title_vi": "Hồi 43. | Cẩm Bảo Tử ngõ hẻm gặp Đới Tung, | Bệnh Quan Sách dương oai gặp Thạch Tú",
+      "num_pairs": 147,
+      "num_chunks": 17,
+      "word_count_vi": 6786,
+      "char_count_src": 8252,
+      "qc_flagged_pairs": 0
+    },
+    {
+      "hoi_num": 44,
+      "title_vi": "Hồi 44. | Phòng riêng ton tót Dương Hùng gặp gái voi dày; | Đêm vắng xông pha Thạch Tú giết sư hổ lửa",
+      "num_pairs": 171,
+      "num_chunks": 19,
+      "word_count_vi": 7882,
+      "char_count_src": 9657,
+      "qc_flagged_pairs": 0
+    },
+    {
+      "hoi_num": 45,
+      "title_vi": "Hồi 45. | Núi Thúy Bình Dương Hùng giết vợ, | Điếm Chúc Gia Thạch Tú đốt nhà",
+      "num_pairs": 139,
+      "num_chunks": 14,
+      "word_count_vi": 5752,
+      "char_count_src": 7341,
+      "qc_flagged_pairs": 1
+    },
+    {
+      "hoi_num": 46,
+      "title_vi": "Hồi 46. | Quỷ Kiểm Nhĩ nhờ thân giúp bạn, | Tống Công Minh nổi giận dấy binh",
+      "num_pairs": 136,
+      "num_chunks": 15,
+      "word_count_vi": 6323,
+      "char_count_src": 8020,
+      "qc_flagged_pairs": 0
+    },
+    {
+      "hoi_num": 47,
+      "title_vi": "Hồi 47. | Bắt Nụy Hổ nữ tướng ra côn, | Đánh Chúc Gia quân sư xuống cứu",
+      "num_pairs": 109,
+      "num_chunks": 10,
+      "word_count_vi": 4332,
+      "char_count_src": 5210,
+      "qc_flagged_pairs": 0
+    },
+    {
+      "hoi_num": 48,
+      "title_vi": "Hồi 48. | Mắc mẹo gian Giải Bảo, Giải Trân phá ngục, | Bầy mưu khéo Tôn Lập, Tôn Lân cướp lao",
+      "num_pairs": 145,
+      "num_chunks": 14,
+      "word_count_vi": 5928,
+      "char_count_src": 7600,
+      "qc_flagged_pairs": 0
+    },
+    {
+      "hoi_num": 49,
+      "title_vi": "Hồi 49. | Bày kế liên hoàn phá nhà Hổ, Chúc, | Kéo cờ thắng trận, về trại Lương Sơn",
+      "num_pairs": 118,
+      "num_chunks": 13,
+      "word_count_vi": 5409,
+      "char_count_src": 6781,
+      "qc_flagged_pairs": 0
+    },
+    {
+      "hoi_num": 50,
+      "title_vi": "Hồi 50. | Sáp Sí Hổ vác gông đánh chết ả đào, | Mỹ Nhiêm Công mắc mưu mất toi cậu ấm.",
+      "num_pairs": 138,
+      "num_chunks": 15,
+      "word_count_vi": 6119,
+      "char_count_src": 7531,
+      "qc_flagged_pairs": 0
+    },
+    {
+      "hoi_num": 51,
+      "title_vi": "Hồi 51. | Lý Quỳ đánh chết Ân Thiên Tích, | Sài Tiến bị hãm Cao Đường Châu",
+      "num_pairs": 126,
+      "num_chunks": 14,
+      "word_count_vi": 5905,
+      "char_count_src": 7044,
+      "qc_flagged_pairs": 0
+    },
+    {
+      "hoi_num": 52,
+      "title_vi": "Hồi 52. | Đới Tung vâng mệnh, tìm Công Tôn Thắng, | Lý Quỳ sốt ruột, chém La Chân Nhân",
+      "num_pairs": 185,
+      "num_chunks": 18,
+      "word_count_vi": 7364,
+      "char_count_src": 8913,
+      "qc_flagged_pairs": 0
+    },
+    {
+      "hoi_num": 53,
+      "title_vi": "Hồi 53. | Nhập Vân Long đấu phép phá Cao Liêm, | Hắc Toàn Phong xuống giếng cứu Sài Tiến",
+      "num_pairs": 131,
+      "num_chunks": 13,
+      "word_count_vi": 5394,
+      "char_count_src": 6498,
+      "qc_flagged_pairs": 0
+    },
+    {
+      "hoi_num": 54,
+      "title_vi": "Hồi 54. | Cao Thái Úy huy động quân Ba Lộ, | Hô Diên Chước dàn trận ngựa Liên Hoàn",
+      "num_pairs": 111,
+      "num_chunks": 12,
+      "word_count_vi": 4865,
+      "char_count_src": 5830,
+      "qc_flagged_pairs": 0
+    },
+    {
+      "hoi_num": 55,
+      "title_vi": "Hồi 55. | Ngô Dụng sai Thời Thiên cắp bảo giáp, | Thang Long lừa Từ Ninh tới Lương Sơn",
+      "num_pairs": 125,
+      "num_chunks": 14,
+      "word_count_vi": 5748,
+      "char_count_src": 7364,
+      "qc_flagged_pairs": 0
+    },
+    {
+      "hoi_num": 56,
+      "title_vi": "Hồi 56. | Từ Ninh dạy phép Cân Liêm Sang, | Tống Giang phá trận Liên Hoàn Mã",
+      "num_pairs": 137,
+      "num_chunks": 15,
+      "word_count_vi": 6292,
+      "char_count_src": 7359,
+      "qc_flagged_pairs": 0
+    },
+    {
+      "hoi_num": 57,
+      "title_vi": "Hồi 57. | Họp Tam Sơn đánh phủ Thanh Châu, | Kết đồng tâm về nơi Thủy Bạc",
+      "num_pairs": 134,
+      "num_chunks": 14,
+      "word_count_vi": 5805,
+      "char_count_src": 6641,
+      "qc_flagged_pairs": 0
+    },
+    {
+      "hoi_num": 58,
+      "title_vi": "Hồi 58. | Miếu Tây Nhạc, giả danh Thái Úy, | Đất Hoa Sơn cứu bạn anh hùng",
+      "num_pairs": 115,
+      "num_chunks": 12,
+      "word_count_vi": 5044,
+      "char_count_src": 6132,
+      "qc_flagged_pairs": 0
+    },
+    {
+      "hoi_num": 59,
+      "title_vi": "Hồi 59. | Núi Mang Đãng, Công Tôn làm phép, | Chợ Tăng Đầu, Tiều Cái trúng tên",
+      "num_pairs": 134,
+      "num_chunks": 15,
+      "word_count_vi": 6152,
+      "char_count_src": 7046,
+      "qc_flagged_pairs": 0
+    },
+    {
+      "hoi_num": 60,
+      "title_vi": "Hồi 60. | Lừa Ngọc Kỳ Lân Ngô Dụng lập mẹo, | Quấy Kim Sa Độ Trương Thuận trổ tài",
+      "num_pairs": 148,
+      "num_chunks": 17,
+      "word_count_vi": 6801,
+      "char_count_src": 7939,
+      "qc_flagged_pairs": 0
+    },
+    {
+      "hoi_num": 61,
+      "title_vi": "Hồi 61. | Bắn lãnh tiễn Yến Thanh cứu chúa, | Cướp pháp trường Thạch Tú thi gan",
+      "num_pairs": 176,
+      "num_chunks": 21,
+      "word_count_vi": 8415,
+      "char_count_src": 9391,
+      "qc_flagged_pairs": 0
+    },
+    {
+      "hoi_num": 62,
+      "title_vi": "Hồi 62. | Tống Giang đến đánh Đại Danh Thành, | Quan Thắng bàn phá Lương Sơn Bạc",
+      "num_pairs": 101,
+      "num_chunks": 12,
+      "word_count_vi": 4882,
+      "char_count_src": 6114,
+      "qc_flagged_pairs": 0
+    },
+    {
+      "hoi_num": 63,
+      "title_vi": "Hồi 63. | Đêm trăng Diên Chước lừa Quan Thắng, | Trời tuyết Công Minh bắt Sách Siêu",
+      "num_pairs": 127,
+      "num_chunks": 13,
+      "word_count_vi": 5270,
+      "char_count_src": 5953,
+      "qc_flagged_pairs": 0
+    },
+    {
+      "hoi_num": 64,
+      "title_vi": "Hồi 64. | Thác Tháp Thiên Vương, trong mơ hiển thánh, | Bạch Điều Lãng Lý, dưới nước báo thù",
+      "num_pairs": 124,
+      "num_chunks": 13,
+      "word_count_vi": 5405,
+      "char_count_src": 6171,
+      "qc_flagged_pairs": 0
+    },
+    {
+      "hoi_num": 65,
+      "title_vi": "Hồi 65. | Đốt Thúy Vân Lâu Thời Thiên vâng lệnh, | Phá Đại Danh Phủ Ngô Dụng lập công",
+      "num_pairs": 94,
+      "num_chunks": 11,
+      "word_count_vi": 4352,
+      "char_count_src": 5688,
+      "qc_flagged_pairs": 0
+    },
+    {
+      "hoi_num": 66,
+      "title_vi": "Hồi 66. | Về Sơn Bạc Tống Giang khao thưởng ba quân, | Đến Lăng Châu Quan Thắng chiêu hàng hai tướng",
+      "num_pairs": 126,
+      "num_chunks": 14,
+      "word_count_vi": 5751,
+      "char_count_src": 7003,
+      "qc_flagged_pairs": 1
+    },
+    {
+      "hoi_num": 67,
+      "title_vi": "Hồi 67. | Tống Công Minh đánh phá Tăng Đầu Thị, | Lư Tuấn Nghĩa bắt sống Sử Văn Cung",
+      "num_pairs": 141,
+      "num_chunks": 15,
+      "word_count_vi": 5966,
+      "char_count_src": 7135,
+      "qc_flagged_pairs": 0
+    },
+    {
+      "hoi_num": 68,
+      "title_vi": "Hồi 68. | Tới Đông Bình Phủ Sử Văn Long mắc nạn, | Bắt Song Thương Tướng Tống Công Minh lập công",
+      "num_pairs": 93,
+      "num_chunks": 11,
+      "word_count_vi": 4436,
+      "char_count_src": 5476,
+      "qc_flagged_pairs": 1
+    },
+    {
+      "hoi_num": 69,
+      "title_vi": "Hồi 69. | Một Vũ Tiễn ném đá đánh anh hùng, | Tống Công Minh bỏ lương bắt tráng sĩ",
+      "num_pairs": 97,
+      "num_chunks": 10,
+      "word_count_vi": 4058,
+      "char_count_src": 4739,
+      "qc_flagged_pairs": 0
+    },
+    {
+      "hoi_num": 70,
+      "title_vi": "Hồi 70 (Hồi kết). | Nhà Trung Nghĩa, bia đá nổi hàng văn, | Vũng Lương Sơn, bạn vàng kinh giấc mộng",
+      "num_pairs": 78,
+      "num_chunks": 11,
+      "word_count_vi": 4413,
+      "char_count_src": 5559,
+      "qc_flagged_pairs": 0
+    }
+  ]
+}

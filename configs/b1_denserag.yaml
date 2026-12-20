@@ -1,0 +1,6 @@
+base: base.yaml
+exp_name: b1_denserag
+method: b1_denserag
+description: "Baseline B1: Single-shot dense/hybrid chunk RAG capped to the same context token budget."
+max_hops: 1
+top_k_chunks: 6

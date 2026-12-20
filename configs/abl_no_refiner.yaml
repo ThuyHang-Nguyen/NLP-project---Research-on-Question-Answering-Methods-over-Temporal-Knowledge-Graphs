@@ -1,0 +1,9 @@
+base: base.yaml
+exp_name: abl_no_refiner
+method: irag
+description: "Ablation: Use raw unrefined triplets instead of 4-stage refined KG."
+max_hops: 2
+early_stop: true
+use_refiner: false
+use_aliases: true
+use_inverse: true

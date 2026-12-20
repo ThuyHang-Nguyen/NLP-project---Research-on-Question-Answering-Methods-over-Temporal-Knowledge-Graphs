@@ -1,0 +1,9 @@
+base: base.yaml
+exp_name: abl_max_hops_1
+method: irag
+description: "Ablation: ICI loop limited to max_hops=1."
+max_hops: 1
+early_stop: true
+use_refiner: true
+use_aliases: true
+use_inverse: true

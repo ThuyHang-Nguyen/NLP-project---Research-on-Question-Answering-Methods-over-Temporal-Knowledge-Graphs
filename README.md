@@ -2,7 +2,7 @@
 
 Dự án cài đặt hoàn chỉnh pipeline **Triplet iRAG (CIRAG)** cho tiểu thuyết cổ điển ***Thủy Hử*** (dữ liệu song ngữ Hán–Việt **`CPR_06`**, bản 70 hồi Kim Thánh Thán), bám sát yêu cầu của `LM-code_requirements.pdf` và kế hoạch trong `1.docx`.
 
-> **Lưu ý quan trọng về phạm vi hồi:** Bộ dữ liệu `CPR_06` là bản **70 hồi** (`Hoi_001.txt` .. `Hoi_070.txt`, trong đó **Hồi 70 là hồi kết**, không có Hồi 71). Vì vậy pipeline mặc định chạy dải **Hồi 39–70 (32 hồi)**, chia đều 8 hồi/người cho 4 thành viên (TV1: 39–46, TV2: 47–54, TV3: 55–62, TV4: 63–70). Mọi script đều nhận cờ `--hoi_start` / `--hoi_end` để đổi linh hoạt.
+
 
 ## 1. Dữ liệu đã tiền xử lý (`data/`)
 
